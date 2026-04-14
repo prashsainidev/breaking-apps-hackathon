@@ -42,6 +42,10 @@ Suggested final structure:
 - one edge-case or validation flow
 - one strong assertion-driven regression flow
 
+## Current Blocker
+
+The hackathon instructions currently point to an OpenRouter-based setup. If your test still asks for Google or Anthropic keys even after following those instructions, the issue is likely package or setup-version mismatch rather than a basic Playwright problem.
+
 ## Notes
 
 - `.env` is ignored and should never be committed
