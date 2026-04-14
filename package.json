@@ -1,9 +1,13 @@
 {
   "name": "my-hackathon-tests",
   "version": "1.0.0",
-  "description": "",
+  "description": "Passmark starter for the Breaking Apps Hackathon",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
